@@ -1,5 +1,5 @@
 discord.py==2.7.1
-pyarr==6.9.0
+pyarr==7.0.1
 pydantic==2.14.4
 pydantic-settings==2.16.4
 seerr==0.2.0
